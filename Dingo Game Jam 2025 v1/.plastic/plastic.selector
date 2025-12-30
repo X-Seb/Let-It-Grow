@@ -1,0 +1,4 @@
+repository "Dingo Game Jam 2025 v1@SilentPlayer677@cloud"
+  path "/"
+    br "/main"
+    co "/main"
